@@ -1,0 +1,20 @@
+{
+  "desc": "MusicFree 自用增强插件集（B站内置正版歌词/CC字幕 + 多源正版歌词聚合 + 酷狗词库）",
+  "plugins": [
+    {
+      "name": "pc",
+      "url": "https://gitee.com/henyuer/myMusicfreePlugins/raw/master/dist/bilibili/index.js",
+      "version": "0.3.0"
+    },
+    {
+      "name": "正版歌词聚合",
+      "url": "https://gitee.com/henyuer/myMusicfreePlugins/raw/master/dist/lyric-hub/index.js",
+      "version": "1.0.0"
+    },
+    {
+      "name": "酷狗音乐",
+      "url": "https://gitee.com/henyuer/myMusicfreePlugins/raw/master/dist/kugou/index.js",
+      "version": "2.0.0"
+    }
+  ]
+}

@@ -3,12 +3,18 @@
     "noImplicitAny": false,
     "noEmitOnError": true,
     "removeComments": true,
-    "allowJs": true,
+    "allowJs": false,
     "sourceMap": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
     "module": "CommonJS",
-    "target": "ES2017",
-    "outDir": "dist",
+    "target": "ES2019",
+    "outDir": ".build",
     "rootDir": "./"
   },
-  "include": ["./kugou/index.ts"]
+  "include": [
+    "./types/shims.d.ts",
+    "./shared/**/*.ts",
+    "./plugins/**/*.ts"
+  ]
 }
